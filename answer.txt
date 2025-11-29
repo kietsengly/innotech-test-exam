@@ -1,0 +1,5 @@
+7.C.15
+7.B.4
+8.b. X-Frame-Options
+9.b. 201
+10.b. SQL Injection
